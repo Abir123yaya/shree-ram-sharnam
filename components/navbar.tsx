@@ -3,10 +3,10 @@
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import Image from "next/image"
 import { Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { navLinks, siteConfig } from "@/lib/site-config"
-import { AnimatedLogo } from "@/components/animated-logo"
 import { CTAButton } from "@/components/cta-button"
 
 export function Navbar() {
@@ -42,7 +42,14 @@ export function Navbar() {
           href="/"
           className="flex items-center gap-2.5 rounded-md outline-none focus-visible:ring-4 focus-visible:ring-primary/40"
         >
-          <AnimatedLogo className="size-11" />
+          <Image
+            src="/images/logo.png"
+            alt=""
+            width={44}
+            height={44}
+            className="size-11 shrink-0"
+            priority
+          />
           <span className="font-serif text-xl font-semibold leading-none text-foreground">
             {siteConfig.shortName}
           </span>
