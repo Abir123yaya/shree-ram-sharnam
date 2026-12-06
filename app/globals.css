@@ -169,3 +169,32 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* The sun ring orbits around a fixed word disk. The ring's center is offset
+   by --logo-orbit-radius and rotated, so the sun travels in a circle. */
+.logo-sun-orbit {
+  --logo-orbit-radius: 2.5px;
+  -webkit-mask-image: radial-gradient(circle closest-side, transparent 58%, #000 62%);
+  mask-image: radial-gradient(circle closest-side, transparent 58%, #000 62%);
+  animation: logo-sun-orbit 5s linear infinite;
+}
+
+.logo-word-disk {
+  -webkit-mask-image: radial-gradient(circle closest-side, #000 54%, transparent 60%);
+  mask-image: radial-gradient(circle closest-side, #000 54%, transparent 60%);
+}
+
+@keyframes logo-sun-orbit {
+  from {
+    transform: rotate(0turn) translateX(var(--logo-orbit-radius));
+  }
+  to {
+    transform: rotate(1turn) translateX(var(--logo-orbit-radius));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-sun-orbit {
+    animation: none;
+  }
+}

@@ -1,7 +1,7 @@
 import Link from "next/link"
-import Image from "next/image"
 import { MapPin, Mail, CalendarClock } from "lucide-react"
 import { navLinks, siteConfig } from "@/lib/site-config"
+import { AnimatedLogo } from "@/components/animated-logo"
 
 export function Footer() {
   return (
@@ -11,13 +11,7 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
-              <Image
-                src="/images/logo.png"
-                alt=""
-                width={44}
-                height={44}
-                className="size-11 shrink-0"
-              />
+              <AnimatedLogo className="size-11" />
               <span className="font-serif text-xl font-semibold text-foreground">
                 {siteConfig.name}
               </span>
