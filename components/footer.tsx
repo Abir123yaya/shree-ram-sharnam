@@ -16,7 +16,7 @@ export function Footer() {
                 alt=""
                 width={44}
                 height={44}
-                className="size-11 shrink-0"
+                className="size-11 shrink-0 rounded-full scale-[1.06]"
               />
               <span className="font-serif text-xl font-semibold text-foreground">
                 {siteConfig.name}
