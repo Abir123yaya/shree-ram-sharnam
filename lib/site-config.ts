@@ -30,13 +30,13 @@ export const siteConfig = {
   ],
 
   // ---------------------------------------------------------------------------
-  // GoFundMe campaign URL.
+  // Zeffy donation page URL.
   // The URL has NOT been provided yet. Leave this empty string ("") and the
-  // Donate button will show "GoFundMe Link Coming Soon". When the real campaign
+  // Donate button will show "Zeffy Link Coming Soon". When the real Zeffy
   // URL is available, paste it below and the button becomes active automatically.
-  // Example: GOFUNDME_URL = "https://www.gofundme.com/f/your-campaign"
+  // Example: ZEFFY_URL = "https://www.zeffy.com/en-US/donation-form/your-campaign"
   // ---------------------------------------------------------------------------
-  GOFUNDME_URL: "",
+  ZEFFY_URL: "",
 
   // Google Maps links (no API key required).
   maps: {

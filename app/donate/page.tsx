@@ -29,7 +29,7 @@ const impact = [
 ]
 
 export default function DonatePage() {
-  const hasLink = siteConfig.GOFUNDME_URL.length > 0
+  const hasLink = siteConfig.ZEFFY_URL.length > 0
 
   return (
     <>
@@ -48,21 +48,21 @@ export default function DonatePage() {
             Give With an Open Heart
           </h2>
           <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-            We are raising funds through GoFundMe to support the ongoing activities and upkeep of
+            We are raising funds through Zeffy to support the ongoing activities and upkeep of
             Shree Ram Sharnam New York. Every contribution, big or small, is deeply appreciated
             and used with care.
           </p>
 
           <div className="mt-8 flex flex-col items-center gap-3">
             {hasLink ? (
-              <CTAButton href={siteConfig.GOFUNDME_URL} external className="text-base">
-                Donate via GoFundMe
+              <CTAButton href={siteConfig.ZEFFY_URL} external className="text-base">
+                Donate via Zeffy
               </CTAButton>
             ) : (
               <>
                 <span className="inline-flex cursor-not-allowed items-center gap-2 rounded-full bg-muted px-7 py-3 text-base font-semibold text-muted-foreground">
                   <Heart className="size-5" aria-hidden="true" />
-                  GoFundMe Link Coming Soon
+                  Zeffy Link Coming Soon
                 </span>
                 <p className="text-sm text-muted-foreground">
                   Our campaign will be live shortly. In the meantime, please{" "}
